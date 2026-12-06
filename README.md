@@ -47,5 +47,3 @@ Photographs of each iteration are stored in `media/`.
 ## Status
 
 Development archive documenting the evolution of the RC racer across three chassis iterations.
-
-Performance specifications and test results will be added as they are measured and validated.
